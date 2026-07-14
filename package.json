@@ -1,0 +1,38 @@
+{
+  "name": "kiro-subdomain-recon-skill",
+  "version": "0.1.0",
+  "description": "A Kiro skill for authorized attack-surface reconnaissance: subdomain discovery, DNS resolution, HTTP probing, screenshots, tech detection, AI risk analysis, and reporting.",
+  "license": "MIT",
+  "author": "Salman Ahmed",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/salmanrajz/kiro-subdomain-recon-skill.git"
+  },
+  "homepage": "https://github.com/salmanrajz/kiro-subdomain-recon-skill#readme",
+  "bugs": {
+    "url": "https://github.com/salmanrajz/kiro-subdomain-recon-skill/issues"
+  },
+  "bin": {
+    "kiro-subdomain-recon-skill": "scripts/install.js"
+  },
+  "files": [
+    "subdomain-recon",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "kiro",
+    "skill",
+    "security",
+    "recon",
+    "subdomain",
+    "attack-surface",
+    "osint",
+    "bug-bounty",
+    "pentest"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
